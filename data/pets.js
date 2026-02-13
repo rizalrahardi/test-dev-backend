@@ -1,0 +1,60 @@
+let pets = [
+  {
+    id: 1,
+    type: "Anjing",
+    breed: "Golden Retriever",
+    name: "Otto",
+    characteristic: "Energik dan senang bermain bola",
+    isFavorite: true,
+  },
+  {
+    id: 2,
+    type: "Anjing",
+    breed: "Siberian Husky",
+    name: "Max",
+    characteristic: "Bulu lebat dan mata biru",
+    isFavorite: true,
+  },
+  {
+    id: 3,
+    type: "Anjing",
+    breed: "Beagle",
+    name: "Bob",
+    characteristic: "Ceria dan aktif mengajak bermain",
+    isFavorite: false,
+  },
+  {
+    id: 4,
+    type: "Kucing",
+    breed: "Persia",
+    name: "Luna",
+    characteristic: "Anggun dan manja",
+    isFavorite: true,
+  },
+  {
+    id: 5,
+    type: "Kucing",
+    breed: "British Short Hair",
+    name: "Milo",
+    characteristic: "Cerdas dan aktif",
+    isFavorite: true,
+  },
+  {
+    id: 6,
+    type: "Ikan",
+    breed: "Koi",
+    name: "Nana",
+    characteristic: "Indah",
+    isFavorite: false,
+  },
+  {
+    id: 7,
+    type: "Ikan",
+    breed: "Ikan Mas",
+    name: "Goldie",
+    characteristic: "Berwarna cerah",
+    isFavorite: false,
+  },
+];
+
+module.exports = pets;
